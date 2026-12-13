@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFL Streams — NFLBite & NFL Webcast Live Free HD Streaming</title>
+    <meta name="description" content="Watch live NFL Streams, NFLBite, NFL Webcast, NBA, NHL, UFC, Boxing, Soccer and more in HD. Free sports streaming with multiple backup servers. No sign-up required.">
+    <meta name="keywords" content="NFL Streams, NFLBite, NFL Webcast, NBA Streams, NHL Streams, UFC Streams, Boxing Streams, Soccer Streams, live sports streaming, free sports streams, watch sports online, HD sports streams">
+    <meta name="author" content="NFL Streams">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="1 day">
+    <meta name="rating" content="general">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="NFL Streams">
+    <meta property="og:title" content="NFL Streams — NFLBite & NFL Webcast Live Free HD Streaming">
+    <meta property="og:description" content="Watch live NFL Streams, NFLBite, NFL Webcast, NBA, NHL, UFC, Boxing, Soccer and more in HD quality. Free sports streaming with multiple backup servers.">
+    <meta property="og:url" content="https://nflstreaminglinks.website">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630/0a0a0a/00e676?text=NFL+Streams">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NFL Streams — NFLBite & NFL Webcast Live Free HD Streaming">
+    <meta name="twitter:description" content="Watch live NFL Streams, NFLBite, NFL Webcast, NBA, NHL, UFC, Boxing, Soccer and more in HD quality. Free sports streaming.">
+    <meta name="twitter:image" content="https://via.placeholder.com/1200x630/0a0a0a/00e676?text=NFL+Streams">
+    
+    <link rel="canonical" href="https://nflstreaminglinks.website">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📺</text></svg>">
+    
+    <!-- Adsterra Pop -->
+    <script data-cfasync="false" src="https://capitalhospitals.org/1/df512af519154e136759827844479e4d"></script>
+    
+    <!-- Popunder Ads -->
+    <script data-cfasync="false" src="//ll.reliedhounder.com/r95F2FxGTkk/146167"></script>
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --bg: #0a0a0a;
+            --bg2: #121212;
+            --bg3: #1a1a1a;
+            --accent: #00e676;
+            --accent-dim: rgba(0, 230, 118, 0.1);
+            --text: #f5f5f5;
+            --text2: #777777;
+            --text3: #555555;
+            --border: #222222;
+            --live: #ff4444;
+            --gold: #ffb300;
+            --discord: #5865F2;
+        }
+
+        body {
+            font-family: -apple-system, 'Segoe UI', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+        }
+
+        /* ===== SIDE STICKY ADS ===== */
+        .side-ad {
+            position: fixed;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 50;
+        }
+        .side-ad.left { left: 10px; }
+        .side-ad.right { right: 10px; }
+
+        /* ===== H1 HERO CONTAINER ===== */
+        .hero-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 30px 24px 16px;
+        }
+
+        .hero-box {
+            background: linear-gradient(135deg, var(--bg2) 0%, var(--bg3) 100%);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 32px 28px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-box::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, var(--accent), transparent);
+        }
+
+        .hero-box h1 {
+            font-size: 1.85rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            line-height: 1.3;
+            margin-bottom: 12px;
+        }
+
+        .hero-box h1 span { color: var(--accent); }
+
+        .hero-box p {
+            color: var(--text2);
+            font-size: 0.9rem;
+            max-width: 750px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* ===== DISCORD BANNER ===== */
+        .discord-banner {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 24px;
+            margin-top: 14px;
+        }
+
+        .discord-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background: var(--discord);
+            color: #fff;
+            padding: 12px 24px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 700;
+            transition: all 0.2s;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .discord-link:hover {
+            opacity: 0.9;
+            transform: translateY(-1px);
+            box-shadow: 0 4px 20px rgba(88, 101, 242, 0.4);
+        }
+
+        .discord-icon {
+            width: 24px;
+            height: 24px;
+            flex-shrink: 0;
+        }
+
+        .discord-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.3;
+        }
+
+        .discord-text small {
+            font-size: 0.72rem;
+            font-weight: 400;
+            opacity: 0.85;
+        }
+
+        /* ===== TOP AD ===== */
+        .top-ad-bar {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 14px 24px 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* ===== BOTTOM STICKY AD ===== */
+        .bottom-ad-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--bg2);
+            border-top: 1px solid var(--border);
+            z-index: 150;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 8px 0;
+        }
+
+        .bottom-ad-close {
+            position: absolute;
+            top: 4px;
+            right: 10px;
+            background: var(--bg3);
+            border: 1px solid var(--border);
+            color: var(--text2);
+            width: 22px;
+            height: 22px;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+
+        .bottom-ad-close:hover { color: var(--live); border-color: var(--live); }
+
+        /* ===== HEADER ===== */
+        header {
+            background: var(--bg2);
+            border-bottom: 1px solid var(--border);
+            padding: 14px 24px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+        }
+
+        .header-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo { display: flex; align-items: center; gap: 10px; cursor: pointer; }
+        .logo-emoji { font-size: 1.5rem; }
+        .logo-text { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.5px; }
+        .logo-text span { color: var(--accent); }
+
+        .live-pill {
+            background: var(--live);
+            color: #fff;
+            padding: 3px 10px;
+            border-radius: 4px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .live-pill::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            background: #fff;
+            border-radius: 50%;
+            animation: blink 1.5s infinite;
+        }
+
+        @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0.3; } }
+
+        /* ===== SEARCH BAR ===== */
+        .search-section {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 14px 24px 0;
+        }
+
+        .search-wrap { position: relative; }
+
+        .search-input {
+            width: 100%;
+            background: var(--bg2);
+            border: 1px solid var(--border);
+            color: var(--text);
+            padding: 11px 16px 11px 42px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            outline: none;
+            transition: all 0.2s;
+        }
+
+        .search-input::placeholder { color: var(--text3); }
+        .search-input:focus { border-color: var(--accent); background: var(--bg3); }
+
+        .search-icon {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text3);
+            font-size: 0.95rem;
+        }
+
+        /* ===== MAIN ===== */
+        main {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px 24px 40px;
+        }
+
+        /* ===== LEAGUE SECTION ===== */
+        .league-block { margin-bottom: 45px; }
+
+        .league-title-bar {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .league-icon { font-size: 1.4rem; }
+        .league-name { font-size: 1.2rem; font-weight: 800; letter-spacing: -0.5px; }
+        .league-count { color: var(--text3); font-size: 0.8rem; font-weight: 400; }
+
+        .featured-tag {
+            background: var(--accent);
+            color: #000;
+            padding: 2px 10px;
+            border-radius: 4px;
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-left: auto;
+        }
+
+        /* ===== MATCH ROW ===== */
+        .match-row {
+            display: flex;
+            align-items: center;
+            background: var(--bg2);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 14px 18px;
+            margin-bottom: 8px;
+            transition: all 0.2s;
+            cursor: pointer;
+            gap: 16px;
+        }
+
+        .match-row:hover { background: var(--bg3); border-color: #333; }
+        .match-row.nfl-row { border-left: 3px solid var(--accent); }
+
+        .match-status {
+            min-width: 70px;
+            text-align: center;
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 4px 0;
+            border-radius: 4px;
+            letter-spacing: 0.5px;
+        }
+
+        .st-live { background: rgba(255, 68, 68, 0.12); color: var(--live); }
+        .st-upcoming { background: rgba(255, 179, 0, 0.1); color: var(--gold); }
+        .st-finished { background: rgba(85, 85, 85, 0.15); color: var(--text3); }
+
+        .teams { flex: 1; display: flex; align-items: center; min-width: 0; }
+        .team { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; }
+
+        .team-logo {
+            width: 32px; height: 32px;
+            border-radius: 6px;
+            object-fit: contain;
+            background: var(--bg3);
+            flex-shrink: 0;
+        }
+
+        .team-logo-ph {
+            width: 32px; height: 32px;
+            border-radius: 6px;
+            background: var(--bg3);
+            display: flex; align-items: center; justify-content: center;
+            font-size: 0.8rem; font-weight: 700;
+            color: var(--accent);
+            flex-shrink: 0;
+        }
+
+        .team-name {
+            font-size: 0.9rem; font-weight: 600;
+            white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+        }
+
+        .team-score {
+            font-size: 1rem; font-weight: 800;
+            color: var(--accent); margin-left: auto;
+        }
+
+        .vs-text {
+            color: var(--text3);
+            font-size: 0.7rem; font-weight: 700;
+            padding: 0 40px; letter-spacing: 1px;
+        }
+
+        .match-time {
+            color: var(--text3);
+            font-size: 0.78rem;
+            min-width: 90px;
+            text-align: right;
+        }
+
+        .watch-btn {
+            background: var(--accent);
+            color: #000; border: none;
+            padding: 7px 16px;
+            border-radius: 6px;
+            font-size: 0.78rem; font-weight: 700;
+            cursor: pointer; transition: all 0.2s;
+            white-space: nowrap;
+            display: flex; align-items: center; gap: 5px;
+        }
+
+        .watch-btn:hover { opacity: 0.85; transform: scale(1.03); }
+
+        .no-results { text-align: center; padding: 80px 20px; color: var(--text2); }
+        .no-results h3 { font-size: 1.1rem; margin-bottom: 8px; }
+
+        /* ===== ARTICLE SECTION ===== */
+        .article-section {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 24px 120px;
+        }
+
+        .article-section h2 {
+            font-size: 1.4rem;
+            font-weight: 800;
+            margin-bottom: 14px;
+            margin-top: 32px;
+            letter-spacing: -0.5px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .article-section h2:first-child { margin-top: 0; }
+        .article-section h2 span { color: var(--accent); }
+
+        .article-section p {
+            color: var(--text2);
+            font-size: 0.92rem;
+            line-height: 1.75;
+            margin-bottom: 14px;
+        }
+
+        .article-section strong { color: var(--text); }
+
+        /* ===== FAQ ===== */
+        .faq-block { margin-top: 40px; }
+
+        .faq-item {
+            background: var(--bg2);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            margin-bottom: 10px;
+            overflow: hidden;
+            transition: all 0.2s;
+        }
+
+        .faq-item:hover { border-color: #333; }
+
+        .faq-question {
+            padding: 16px 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--text);
+            transition: all 0.2s;
+        }
+
+        .faq-question:hover { color: var(--accent); }
+
+        .faq-icon {
+            font-size: 1.2rem;
+            color: var(--accent);
+            transition: transform 0.3s;
+            flex-shrink: 0;
+            margin-left: 12px;
+        }
+
+        .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-item.open .faq-answer { max-height: 300px; }
+
+        .faq-answer-inner {
+            padding: 0 20px 16px;
+            color: var(--text2);
+            font-size: 0.9rem;
+            line-height: 1.7;
+        }
+
+        .loading { text-align: center; padding: 80px 20px; color: var(--text2); }
+
+        .spinner {
+            width: 40px; height: 40px;
+            border: 3px solid var(--border);
+            border-top-color: var(--accent);
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+            margin: 0 auto 16px;
+        }
+
+        @keyframes spin { to { transform: rotate(360deg); } }
+
+        .error-box { text-align: center; padding: 80px 20px; color: var(--text2); }
+        .error-box h3 { color: var(--live); font-size: 1.1rem; margin-bottom: 8px; }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 24px;
+            text-align: center;
+            color: var(--text3);
+            font-size: 0.8rem;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 1200px) { .side-ad { display: none; } }
+
+        @media (max-width: 640px) {
+            .hero-box h1 { font-size: 1.35rem; }
+            .hero-box p { font-size: 0.82rem; }
+            .hero-box { padding: 24px 18px; }
+            .match-row { flex-wrap: wrap; gap: 10px; padding: 12px 14px; }
+            .match-status { min-width: 60px; }
+            .match-time { display: none; }
+            .teams { width: 100%; order: 2; }
+            .watch-btn { order: 3; margin-left: auto; }
+            .team-name { font-size: 0.82rem; }
+            .vs-text { padding: 0 20px; }
+            .article-section h2 { font-size: 1.15rem; }
+            .discord-link { padding: 10px 16px; font-size: 0.82rem; }
+            .discord-text small { font-size: 0.68rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== LEFT SIDE STICKY AD ===== -->
+    <div class="side-ad left">
+        <script type="text/javascript">
+            atOptions = {
+                'key' : '8e4c9449e67a44eddf92e9118ccf94a6',
+                'format' : 'iframe',
+                'height' : 600,
+                'width' : 160,
+                'params' : {}
+            };
+        </script>
+        <script type="text/javascript" data-cfasync="false" src="https://czernik.org/22/8e4c9449e67a44eddf92e9118ccf94a6"></script>
+    </div>
+
+    <!-- ===== RIGHT SIDE STICKY AD ===== -->
+    <div class="side-ad right">
+        <script type="text/javascript">
+            atOptions = {
+                'key' : '8e4c9449e67a44eddf92e9118ccf94a6',
+                'format' : 'iframe',
+                'height' : 600,
+                'width' : 160,
+                'params' : {}
+            };
+        </script>
+        <script type="text/javascript" data-cfasync="false" src="https://czernik.org/22/8e4c9449e67a44eddf92e9118ccf94a6"></script>
+    </div>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <div class="header-inner">
+            <div class="logo" onclick="scrollToTop()">
+                <span class="logo-emoji">📺</span>
+                <div class="logo-text">NFL <span>Streams</span></div>
+            </div>
+            <div class="live-pill">LIVE</div>
+        </div>
+    </header>
+
+    <!-- ===== H1 HERO CONTAINER ===== -->
+    <div class="hero-container">
+        <div class="hero-box">
+            <h1>Watch Live Football on <span>NFL Streams</span> — NFLBite & NFL Webcast HD</h1>
+            <p>Catch every NFL game live with NFL Streams. Powered by NFLBite-style coverage and the NFL Webcast browser player, you also get NBA, NHL, UFC, Boxing and Soccer in HD with three backup servers per match and zero sign-up.</p>
+        </div>
+    </div>
+
+    <!-- ===== TOP AD ===== -->
+    <div class="top-ad-bar">
+        <script type="text/javascript">
+            atOptions = {
+                'key' : '655141688519d68a8371122b016ee39c',
+                'format' : 'iframe',
+                'height' : 90,
+                'width' : 728,
+                'params' : {}
+            };
+        </script>
+        <script type="text/javascript" data-cfasync="false" src="https://czernik.org/22/655141688519d68a8371122b016ee39c"></script>
+    </div>
+
+    <!-- ===== SEARCH BAR ===== -->
+    <div class="search-section">
+        <div class="search-wrap">
+            <span class="search-icon">🔍</span>
+            <input type="text" class="search-input" id="searchInput" placeholder="Search teams, leagues, matches..." oninput="handleSearch()">
+        </div>
+    </div>
+
+    <!-- ===== DISCORD BANNER ===== -->
+    <div class="discord-banner">
+        <a href="https://discord.gg/g3S6PzpX" target="_blank" rel="noopener" class="discord-link">
+            <svg class="discord-icon" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.010c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+            </svg>
+            <div class="discord-text">
+                <span>Join Discord for Updates</span>
+                <small>Get instant match links & notifications</small>
+            </div>
+        </a>
+    </div>
+
+    <!-- ===== MAIN ===== -->
+    <main>
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <p>Loading matches...</p>
+        </div>
+        <div id="content"></div>
+        <div id="noResults" class="no-results" style="display:none;">
+            <h3>No matches found</h3>
+            <p>Try a different search term.</p>
+        </div>
+        <div id="errorBox" class="error-box" style="display:none;">
+            <h3>⚠ Could not load matches</h3>
+            <p>Check API connection and refresh.</p>
+        </div>
+    </main>
+
+    <!-- ===== ARTICLE SECTION ===== -->
+    <div class="article-section">
+
+        <!-- 1. NFL Streams -->
+        <h2><span>NFL Streams</span> — Your Go-To Destination for Live Football</h2>
+        <p><strong>NFL Streams</strong> exists to make watching live football as simple as possible. When you land on the homepage, the match list is already loading data from a live API that refreshes every sixty seconds. You see every game that is currently live, every game that is about to start, and every game that has already finished, all sorted by league with NFL pinned at the top. Each match card shows both teams, their logos, the current score if the game is in progress, the scheduled kickoff time, and a green Watch button. Click it and you are taken to a dedicated player page with three server options. No account, no payment, no friction.</p>
+
+        <!-- 2. NFLBite -->
+        <h2>Why <span>NFLBite</span> Fans Are Making the Switch</h2>
+        <p>For years, <strong>NFLBite</strong> was the name fans typed when they wanted to watch NFL games without cable. The site built a loyal following because it worked when nothing else did. But times change, and NFL Streams picks up where NFLBite left off with a sharper, more dependable experience. The match coverage is the same: every Thursday, Sunday, and Monday game, plus playoffs and the Super Bowl. What is different is the delivery. Pages load faster because the ad load is lighter. Streams are more reliable because each game ships with three independent server links instead of one. And the interface is cleaner, so finding your game takes seconds, not minutes.</p>
+
+        <!-- 3. NFL Webcast -->
+        <h2><span>NFL Webcast</span> — The Player That Just Works</h2>
+        <p>The <strong>NFL Webcast</strong> is the streaming engine that powers every watch page on this site. It is not an app, not a plugin, not a browser extension. It is a lightweight video player that loads inside an iframe the moment you click Watch. It runs on Chrome, Firefox, Safari, Edge, Brave, Opera, and every major mobile browser without exception. The player automatically scales its resolution to match your internet speed, so if your connection dips, the video adjusts instead of freezing. Full-screen mode is one click away, and switching between Server 1, 2, and 3 happens instantly without a page reload. If you have ever wrestled with a broken streaming plugin, the NFL Webcast is the relief you have been waiting for.</p>
+
+        <!-- 4. NFL Streams Schedule -->
+        <h2>Never Miss a Game with <span>NFL Streams</span> Full Season Coverage</h2>
+        <p>The NFL season runs from August preseason through February Super Bowl, and <strong>NFL Streams</strong> covers every single game on that calendar. Preseason matchups, Week 1 through Week 18, wildcard weekend, divisional playoffs, conference championships, the Pro Bowl, and the Super Bowl are all listed. NFL games are pinned at the top of the match list with a green FEATURED tag and a left-border accent so they stand out from other sports. The search bar lets you filter by typing a team name like Eagles, Ravens, Bills, or Lions, and the list updates instantly as you type. No need to press Enter or click a button.</p>
+
+        <!-- 5. NFLBite Legacy -->
+        <h2>Carrying the <span>NFLBite</span> Legacy Forward</h2>
+        <p>The <strong>NFLBite</strong> community was built on a simple idea: fans helping fans find working streams. NFL Streams honors that idea and extends it. The match list is the same familiar format NFLBite users will recognize: league sections, team names with logos, live scores, and a clear Watch button. But we have added improvements that NFLBite never had. A dedicated watch page instead of a popup modal means you get a full-screen player without clutter. A related-matches section at the bottom of the watch page suggests other live games so you can hop between matches without going back to the homepage. And an active Discord server keeps the community spirit alive.</p>
+
+        <!-- 6. NFL Webcast Performance -->
+        <h2><span>NFL Webcast</span> Performance — Fast, Adaptive, Reliable</h2>
+        <p>Speed is the single most important feature of any streaming player, and the <strong>NFL Webcast</strong> is built around it. When you click Watch, the player begins loading Server 1 immediately. If the stream does not start within a few seconds, a loading spinner appears so you know the connection is being established. After eight seconds, the spinner auto-hides so you are never stuck looking at a loading screen indefinitely. If Server 1 is down, clicking Server 2 or Server 3 in the bar below the player swaps the stream in under a second. The player remembers which server you last selected, so when you navigate to a related match, your preferred server stays active.</p>
+
+        <!-- 7. NFL Streams Multi-Sport -->
+        <h2>Beyond the Gridiron — <span>NFL Streams</span> Covers Every Major Sport</h2>
+        <p>Football is the headline, but <strong>NFL Streams</strong> pulls live data for a dozen other leagues too. NBA games from the regular season through the NBA Finals are listed with a basketball icon. NHL matchups including Stanley Cup Playoff games appear with a hockey icon. UFC fight cards, boxing pay-per-views, and soccer fixtures from the Premier League, La Liga, Serie A, Bundesliga, and Champions League round out the schedule. Every sport gets the same treatment: three backup servers, live score tracking, match status badges, and a one-click path to the player. Use the search bar to narrow down by league name or team name.</p>
+
+        <!-- 8. NFLBite Community Spirit -->
+        <h2>The <span>NFLBite</span> Community Lives On in Our Discord</h2>
+        <p>One of the things that made <strong>NFLBite</strong> special was its community. Fans would share working links in comment threads, warn each other about broken streams, and talk about the games as they unfolded. We have moved that experience to Discord. The purple Join Discord for Updates banner sits right below the search bar on the homepage and directly above the player on the watch page. One click takes you into the server where fans post mirror links when a server goes down, flag broken streams, discuss plays in real time, and help newcomers find their way. If the site ever experiences downtime, the Discord server is your backup plan.</p>
+
+        <!-- 9. NFL Webcast How-To -->
+        <h2>How to Use <span>NFL Webcast</span> — From Homepage to Live Stream in Seconds</h2>
+        <p>The path from landing on the site to watching a live game takes three steps. Step one: scroll the match list or use the search bar to find the game you want. Step two: click the green Watch button or tap anywhere on the match row. Step three: the watch page loads with the NFL Webcast player already pulling Server 1. If the stream is choppy, blank, or stuck on a loading screen, click Server 2 or Server 3 in the bar beneath the player. That is the entire process. No login wall, no email verification, no captcha, no waiting timer. The player supports full-screen mode on every device, and the related-matches section at the bottom lets you switch games without returning to the homepage.</p>
+
+        <!-- ===== FAQ ===== -->
+        <div class="faq-block">
+            <h2>Frequently Asked <span>Questions</span></h2>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    Is NFL Streams completely free to use?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Yes, one hundred percent free. No subscription, no paywall, no hidden fees. Open the site, find your match, click Watch, and the stream loads immediately.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    Is this a good replacement for NFLBite?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Yes. NFL Streams covers the same NFL schedule that NFLBite did, with the added benefit of three backup servers per game and a cleaner, faster interface.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    What is NFL Webcast and how does it work?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        NFL Webcast is our in-browser streaming player. It requires no plugins or downloads. Click Watch on any match and the player loads the stream directly in your browser, with full-screen support and instant server switching.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    What should I do if a stream stops or buffers?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Click Server 2 or Server 3 in the bar below the player. Each match has three independent links, so if one drops or buffers, you can switch in under a second and keep watching.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    Do I need to create an account or sign in?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        No. There is no account system on NFL Streams. No email, no password, no profile. You visit the site, you watch, you leave. Nothing to sign up for.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    Can I watch on my phone or tablet?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Yes. The site and the NFL Webcast player are fully responsive. They work on iPhone, Android, iPad, Android tablets, laptops, and desktop computers. No app download is required.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    How do I find a specific team or game?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Use the search bar below the hero section. Type a team name, city, or league and the match list filters instantly as you type. No need to press Enter or click a search button.
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFaq(this)">
+                    Where can I get backup links and live updates?
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <div class="faq-answer-inner">
+                        Join the Discord server using the purple banner on the homepage or watch page. Fans share working mirror links, report broken servers, and discuss games in real time.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>NFL Streams — Powered by FlyEmbed API</p>
+        <p style="margin-top:6px; color:var(--text3);">We don't host streams. All content embedded from third-party sources.</p>
+    </footer>
+
+    <!-- ===== BOTTOM STICKY AD ===== -->
+    <div class="bottom-ad-bar" id="bottomAdBar">
+        <button class="bottom-ad-close" onclick="closeBottomAd()">✕</button>
+        <script type="text/javascript">
+            atOptions = {
+                'key' : '655141688519d68a8371122b016ee39c',
+                'format' : 'iframe',
+                'height' : 90,
+                'width' : 728,
+                'params' : {}
+            };
+        </script>
+        <script type="text/javascript" data-cfasync="false" src="https://czernik.org/22/655141688519d68a8371122b016ee39c"></script>
+    </div>
+
+    <!-- ===== HISTATS ANALYTICS ===== -->
+    <script type="text/javascript">var _Hasync= _Hasync|| [];
+    _Hasync.push(['Histats.start', '1,5067629,4,4,130,70,00010000']);
+    _Hasync.push(['Histats.fasi', '1']);
+    _Hasync.push(['Histats.track_hits', '']);
+    (function() {
+    var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+    hs.src = ('//s10.histats.com/js15_as.js');
+    (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+    })();</script>
+    <noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?5067629&101" alt="tracker free" border="0"></a></noscript>
+
+    <script>
+        function closeBottomAd() {
+            document.getElementById('bottomAdBar').style.display = 'none';
+        }
+
+        function toggleFaq(el) {
+            const item = el.parentElement;
+            item.classList.toggle('open');
+        }
+
+        const API_URL = 'https://flyembed-panel.pages.dev/flyembed/matches';
+
+        let allMatches = [];
+        let searchQuery = '';
+
+        async function fetchMatches() {
+            try {
+                const res = await fetch(API_URL);
+                const data = await res.json();
+                if (data && data.matches && data.matches.length > 0) {
+                    allMatches = data.matches;
+                    render();
+                } else {
+                    showError();
+                }
+            } catch (err) {
+                console.error(err);
+                showError();
+            }
+        }
+
+        function handleSearch() {
+            searchQuery = document.getElementById('searchInput').value.toLowerCase().trim();
+            render();
+        }
+
+        function groupByLeague(matches) {
+            const groups = {};
+            matches.forEach(m => {
+                const lg = m.league || 'Other';
+                if (!groups[lg]) groups[lg] = [];
+                groups[lg].push(m);
+            });
+            return groups;
+        }
+
+        function sortLeagues(leagues) {
+            return leagues.sort((a, b) => {
+                if (a === 'NFL') return -1;
+                if (b === 'NFL') return 1;
+                return a.localeCompare(b);
+            });
+        }
+
+        function leagueIcon(lg) {
+            const map = {
+                NFL: '🏈', NBA: '🏀', NHL: '🏒', Soccer: '⚽',
+                MLB: '⚾', UFC: '🥊', WWE: '🤼', Tennis: '🎾',
+                F1: '🏎️', Cricket: '🏏', Boxing: '🥊',
+            };
+            return map[lg] || '📺';
+        }
+
+        function render() {
+            document.getElementById('loading').style.display = 'none';
+            const root = document.getElementById('content');
+
+            let matches = allMatches;
+            if (searchQuery) {
+                matches = allMatches.filter(m => {
+                    const t1 = (m.teamOne || '').toLowerCase();
+                    const t2 = (m.teamTwo || '').toLowerCase();
+                    const lg = (m.league || '').toLowerCase();
+                    return t1.includes(searchQuery) ||
+                           t2.includes(searchQuery) ||
+                           lg.includes(searchQuery);
+                });
+            }
+
+            if (matches.length === 0) {
+                root.innerHTML = '';
+                document.getElementById('noResults').style.display = 'block';
+                return;
+            } else {
+                document.getElementById('noResults').style.display = 'none';
+            }
+
+            const grouped = groupByLeague(matches);
+            const leagues = sortLeagues(Object.keys(grouped));
+
+            let html = '';
+
+            leagues.forEach(lg => {
+                const list = grouped[lg];
+                const isNFL = lg === 'NFL';
+
+                html += `<div class="league-block">`;
+                html += `<div class="league-title-bar">`;
+                html += `<span class="league-icon">${leagueIcon(lg)}</span>`;
+                html += `<span class="league-name">${lg}</span>`;
+                html += `<span class="league-count">${list.length} matches</span>`;
+                if (isNFL) html += `<span class="featured-tag">FEATURED</span>`;
+                html += `</div>`;
+
+                list.forEach(m => {
+                    html += buildRow(m, isNFL);
+                });
+
+                html += `</div>`;
+            });
+
+            root.innerHTML = html;
+        }
+
+        function buildRow(m, isNFL) {
+            const t1 = m.teamOne || 'Team 1';
+            const t2 = m.teamTwo || 'Team 2';
+            const t1Logo = m.teamOneLogo || '';
+            const t2Logo = m.teamTwoLogo || '';
+            const id = m.id || Math.random();
+            const status = m.status || 'upcoming';
+            const s1 = m.scoreOne !== undefined ? m.scoreOne : '';
+            const s2 = m.scoreTwo !== undefined ? m.scoreTwo : '';
+            const time = m.time || m.date || 'TBA';
+
+            const stClass = status === 'live' ? 'st-live' : status === 'finished' ? 'st-finished' : 'st-upcoming';
+            const stText = status === 'live' ? 'LIVE' : status === 'finished' ? 'FT' : 'SOON';
+
+            return `
+                <div class="match-row ${isNFL ? 'nfl-row' : ''}" onclick="goToWatch('${id}')">
+                    <div class="match-status ${stClass}">${stText}</div>
+                    <div class="teams">
+                        <div class="team">
+                            ${t1Logo
+                                ? `<img class="team-logo" src="${t1Logo}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="team-logo-ph" style="display:none">${t1.charAt(0)}</div>`
+                                : `<div class="team-logo-ph">${t1.charAt(0)}</div>`}
+                            <span class="team-name">${esc(t1)}</span>
+                            ${s1 !== '' ? `<span class="team-score">${s1}</span>` : ''}
+                        </div>
+                        <span class="vs-text">VS</span>
+                        <div class="team">
+                            ${t2Logo
+                                ? `<img class="team-logo" src="${t2Logo}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="team-logo-ph" style="display:none">${t2.charAt(0)}</div>`
+                                : `<div class="team-logo-ph">${t2.charAt(0)}</div>`}
+                            <span class="team-name">${esc(t2)}</span>
+                            ${s2 !== '' ? `<span class="team-score">${s2}</span>` : ''}
+                        </div>
+                    </div>
+                    <div class="match-time">${time}</div>
+                    <button class="watch-btn" onclick="event.stopPropagation(); goToWatch('${id}')">▶ Watch</button>
+                </div>
+            `;
+        }
+
+        function goToWatch(id) {
+            window.location.href = 'watch.html?id=' + id;
+        }
+
+        function esc(s) {
+            if (!s) return '';
+            return s.replace(/'/g, "\\'").replace(/"/g, '&quot;');
+        }
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function showError() {
+            document.getElementById('loading').style.display = 'none';
+            document.getElementById('errorBox').style.display = 'block';
+        }
+
+        fetchMatches();
+        setInterval(fetchMatches, 60000);
+    </script>
+
+</body>
+</html>
